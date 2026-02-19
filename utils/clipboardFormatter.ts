@@ -1,3 +1,4 @@
+
 import { Task } from '../types';
 
 export const formatTasksForClipboard = (date: string, tasks: Task[]): string => {
@@ -27,7 +28,7 @@ export const formatTasksForClipboard = (date: string, tasks: Task[]): string => 
   if (completedTasks.length > 0) {
     content += "[완료된 할 일] 🎉\n";
     completedTasks.forEach(task => {
-      content += `✅ ${task.text}\n`;
+      content += `• ${task.text}\n`;
     });
     content += "\n";
   }
@@ -35,7 +36,7 @@ export const formatTasksForClipboard = (date: string, tasks: Task[]): string => 
   if (pendingTasks.length > 0) {
     content += "[진행 중인 할 일] 🔥\n";
     pendingTasks.forEach(task => {
-      content += `⬜ ${task.text}\n`;
+      content += `• ${task.text}\n`;
     });
   }
 
